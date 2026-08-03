@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IslaDrive — Premium car rental in the Philippines. Rent economy cars, sedans, SUVs, MPVs and premium vehicles for your island adventures. Trusted by tourists and locals." />
+  <meta name="theme-color" content="#0f766e" />
+  <title>IslaDrive — Car Rental Philippines | Book Your Island Ride</title>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="IslaDrive — Car Rental Philippines" />
+  <meta property="og:description" content="Explore the Philippines your way. Affordable, reliable car rentals for tourists and locals — book in 3 easy steps." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B4%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- ===== Top Bar ===== -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__item">📞 +63 917 555 0143</span>
+      <span class="topbar__item">✉️ hello@isladrive.ph</span>
+      <span class="topbar__item topbar__item--hide">🕑 Open daily · 7:00 AM – 9:00 PM</span>
+      <span class="topbar__item topbar__spacer"></span>
+      <span class="topbar__item">🇵🇭 Metro Manila · Cebu · Palawan · Davao</span>
+    </div>
+  </div>
+
+  <!-- ===== Header / Nav ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="brand" aria-label="IslaDrive home">
+        <span class="brand__mark">🌴</span>
+        <span class="brand__text">Isla<span>Drive</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#fleet" class="nav__link">Our Fleet</a>
+        <a href="#how" class="nav__link">How It Works</a>
+        <a href="#why" class="nav__link">Why Us</a>
+        <a href="#faq" class="nav__link">FAQ</a>
+        <a href="#book" class="nav__cta btn btn--primary">Book Now</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="home">
+    <div class="hero__bg" id="heroBg"></div>
+    <div class="hero__overlay"></div>
+    <div class="container hero__inner">
+      <div class="hero__content reveal">
+        <span class="hero__badge">🌊 Your island adventure starts here</span>
+        <h1 class="hero__title">Explore the Philippines,<br /><span class="grad-text">your way.</span></h1>
+        <p class="hero__sub">
+          Reliable, well-maintained cars for tourists and locals. From city drives in
+          Manila to island escapes in Palawan — book in 3 easy steps and hit the road.
+        </p>
+        <div class="hero__actions">
+          <a href="#book" class="btn btn--primary btn--lg">Book Your Car</a>
+          <a href="#fleet" class="btn btn--ghost btn--lg">Browse the Fleet</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat"><strong data-count="12000">0</strong><span>Happy trips</span></div>
+          <div class="stat"><strong data-count="45">0</strong><span>Vehicle models</span></div>
+          <div class="stat"><strong data-count="4">0</strong><span>Pickup cities</span></div>
+          <div class="stat"><strong data-count="24">0</strong><span>Hr road support</span></div>
+        </div>
+      </div>
+
+      <!-- Quick search card -->
+      <div class="quicksearch reveal" id="quicksearch">
+        <h3 class="quicksearch__title">Find your ride</h3>
+        <form class="quicksearch__form" id="quickForm">
+          <label class="field">
+            <span>Pick-up location</span>
+            <select name="pickup" required>
+              <option value="" disabled selected>Select city</option>
+              <option>Manila — NAIA Airport</option>
+              <option>Cebu — Mactan Airport</option>
+              <option>Palawan — Puerto Princesa</option>
+              <option>Davao — Downtown</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Pick-up date</span>
+            <input type="date" name="start" required />
+          </label>
+          <label class="field">
+            <span>Return date</span>
+            <input type="date" name="end" required />
+          </label>
+          <button type="submit" class="btn btn--primary btn--block">Search Cars →</button>
+        </form>
+      </div>
+    </div>
+    <div class="hero__wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,64 C240,120 480,0 720,32 C960,64 1200,128 1440,72 L1440,120 L0,120 Z"></path></svg>
+    </div>
+  </section>
+
+  <!-- ===== Trust strip ===== -->
+  <section class="trust">
+    <div class="container trust__inner">
+      <div class="trust__item"><span>✅</span> Fully insured vehicles</div>
+      <div class="trust__item"><span>🧼</span> Sanitized &amp; serviced</div>
+      <div class="trust__item"><span>💸</span> No hidden fees</div>
+      <div class="trust__item"><span>📍</span> Free airport delivery</div>
+      <div class="trust__item"><span>🛟</span> 24/7 roadside help</div>
+    </div>
+  </section>
+
+  <!-- ===== How it works ===== -->
+  <section class="section how" id="how">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="eyebrow">Simple &amp; fast</span>
+        <h2 class="section__title">Rent a car in 3 easy steps</h2>
+        <p class="section__lead">No paperwork headaches. No surprises. Just a smooth ride from booking to the open road.</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <div class="step__num">01</div>
+          <div class="step__icon">🚗</div>
+          <h3>Choose Your Car</h3>
+          <p>Browse available vehicles by budget and needs — from zippy economy cars to spacious SUVs and MPVs.</p>
+        </article>
+        <div class="step__line" aria-hidden="true"></div>
+        <article class="step reveal">
+          <div class="step__num">02</div>
+          <div class="step__icon">🗺️</div>
+          <h3>Set Your Trip</h3>
+          <p>Pick your location, rental dates and preferred return point. Airport, hotel or your doorstep — you choose.</p>
+        </article>
+        <div class="step__line" aria-hidden="true"></div>
+        <article class="step reveal">
+          <div class="step__num">03</div>
+          <div class="step__icon">🔑</div>
+          <h3>Book &amp; Drive</h3>
+          <p>Confirm your booking, get instant confirmation, and grab the keys. You're ready to hit the road!</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Fleet ===== -->
+  <section class="section fleet" id="fleet">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="eyebrow">Our fleet</span>
+        <h2 class="section__title">Cars available in the Philippines</h2>
+        <p class="section__lead">A clean, well-maintained selection for every trip and budget. Rates in Philippine Peso (₱), per day, inclusive of basic insurance.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="filters reveal" id="filters" role="tablist" aria-label="Filter vehicles">
+        <button class="filter is-active" data-filter="all">All</button>
+        <button class="filter" data-filter="economy">Economy</button>
+        <button class="filter" data-filter="sedan">Sedan</button>
+        <button class="filter" data-filter="suv">SUV</button>
+        <button class="filter" data-filter="mpv">MPV</button>
+        <button class="filter" data-filter="pickup">Pickup</button>
+        <button class="filter" data-filter="premium">Premium</button>
+      </div>
+
+      <div class="cars" id="cars"><!-- injected by JS --></div>
+    </div>
+  </section>
+
+  <!-- ===== Why us ===== -->
+  <section class="section why" id="why">
+    <div class="container why__grid">
+      <div class="why__media reveal">
+        <img id="lifestyleImg" alt="Happy customers picking up their rental car in the Philippines" loading="lazy" />
+        <div class="why__badge">
+          <strong>4.9 ★</strong>
+          <span>2,300+ reviews</span>
+        </div>
+      </div>
+      <div class="why__content reveal">
+        <span class="eyebrow">Why IslaDrive</span>
+        <h2 class="section__title">Built for tourists &amp; locals alike</h2>
+        <p class="section__lead">We know Philippine roads — from EDSA traffic to the coastal highways of Cebu. Here's why thousands trust us with their trips.</p>
+        <ul class="feature-list">
+          <li><span>🛡️</span><div><strong>Transparent pricing</strong><p>The price you see is the price you pay. Insurance included, no hidden charges.</p></div></li>
+          <li><span>🧭</span><div><strong>Local know-how</strong><p>Free route tips, toll guides and hidden-gem recommendations from real Pinoy drivers.</p></div></li>
+          <li><span>⚡</span><div><strong>Instant booking</strong><p>Reserve in minutes and get confirmation straight to your phone and email.</p></div></li>
+          <li><span>🤝</span><div><strong>Flexible &amp; friendly</strong><p>Free cancellation up to 24 hours before pick-up. English &amp; Tagalog support.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Booking form ===== -->
+  <section class="section book" id="book">
+    <div class="container book__grid">
+      <div class="book__intro reveal">
+        <span class="eyebrow eyebrow--light">Ready to roll?</span>
+        <h2 class="section__title">Book your rental</h2>
+        <p class="section__lead">Fill in your trip details and we'll confirm availability within minutes. Prefer to talk? Message us on Viber or call anytime.</p>
+        <ul class="book__perks">
+          <li>✅ Free cancellation up to 24h before pick-up</li>
+          <li>✅ Airport &amp; hotel delivery available</li>
+          <li>✅ Unlimited mileage on most vehicles</li>
+          <li>✅ Pay online or on pick-up</li>
+        </ul>
+        <div class="book__contact">
+          <a href="tel:+639175550143" class="book__contactline">📞 +63 917 555 0143</a>
+          <a href="mailto:hello@isladrive.ph" class="book__contactline">✉️ hello@isladrive.ph</a>
+        </div>
+      </div>
+
+      <form class="bookform reveal" id="bookForm" novalidate>
+        <div class="bookform__row">
+          <label class="field">
+            <span>Full name *</span>
+            <input type="text" name="name" placeholder="Juan Dela Cruz" required />
+          </label>
+          <label class="field">
+            <span>Email *</span>
+            <input type="email" name="email" placeholder="you@email.com" required />
+          </label>
+        </div>
+        <div class="bookform__row">
+          <label class="field">
+            <span>Mobile number *</span>
+            <input type="tel" name="phone" placeholder="+63 9XX XXX XXXX" required />
+          </label>
+          <label class="field">
+            <span>Vehicle type *</span>
+            <select name="vehicle" id="bookVehicle" required>
+              <option value="" disabled selected>Select vehicle</option>
+              <option>Economy</option>
+              <option>Sedan</option>
+              <option>SUV</option>
+              <option>MPV</option>
+              <option>Pickup</option>
+              <option>Premium</option>
+            </select>
+          </label>
+        </div>
+        <div class="bookform__row">
+          <label class="field">
+            <span>Pick-up location *</span>
+            <select name="pickup" required>
+              <option value="" disabled selected>Select location</option>
+              <option>Manila — NAIA Airport</option>
+              <option>Manila — Makati / BGC</option>
+              <option>Cebu — Mactan Airport</option>
+              <option>Cebu — City Center</option>
+              <option>Palawan — Puerto Princesa</option>
+              <option>Davao — Downtown</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Return location *</span>
+            <select name="dropoff" required>
+              <option value="" disabled selected>Select location</option>
+              <option>Same as pick-up</option>
+              <option>Manila — NAIA Airport</option>
+              <option>Cebu — Mactan Airport</option>
+              <option>Palawan — Puerto Princesa</option>
+              <option>Davao — Downtown</option>
+            </select>
+          </label>
+        </div>
+        <div class="bookform__row">
+          <label class="field">
+            <span>Pick-up date *</span>
+            <input type="date" name="start" required />
+          </label>
+          <label class="field">
+            <span>Return date *</span>
+            <input type="date" name="end" required />
+          </label>
+        </div>
+        <label class="field">
+          <span>Special requests</span>
+          <textarea name="notes" rows="3" placeholder="Child seat, GPS, additional driver, preferred model…"></textarea>
+        </label>
+        <label class="check">
+          <input type="checkbox" name="agree" required />
+          <span>I agree to the rental terms and privacy policy.</span>
+        </label>
+        <button type="submit" class="btn btn--primary btn--block btn--lg">Confirm Booking</button>
+        <p class="bookform__note">You'll receive a confirmation by email. No payment is taken until your booking is approved.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Testimonials ===== -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="eyebrow">Loved by travelers</span>
+        <h2 class="section__title">What our drivers say</h2>
+      </div>
+      <div class="tcards">
+        <figure class="tcard reveal">
+          <div class="tcard__stars">★★★★★</div>
+          <blockquote>"Booked an SUV for our Cebu-to-Moalboal trip. Spotless car, delivered right to our hotel. Super smooth from start to finish!"</blockquote>
+          <figcaption><strong>Maria S.</strong> · Tourist from Manila</figcaption>
+        </figure>
+        <figure class="tcard reveal">
+          <div class="tcard__stars">★★★★★</div>
+          <blockquote>"As a local, I rent monthly for work. Fair prices, no hidden fees, and their support answers on Viber in minutes. Highly recommend."</blockquote>
+          <figcaption><strong>Rafael T.</strong> · Business owner, Davao</figcaption>
+        </figure>
+        <figure class="tcard reveal">
+          <div class="tcard__stars">★★★★★</div>
+          <blockquote>"First time driving in the Philippines and they made it easy. Gave us route tips for Palawan and the MPV fit our whole family."</blockquote>
+          <figcaption><strong>James &amp; Aiko</strong> · Visitors from Japan</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section faq" id="faq">
+    <div class="container faq__wrap">
+      <div class="section__head reveal">
+        <span class="eyebrow">Good to know</span>
+        <h2 class="section__title">Frequently asked questions</h2>
+      </div>
+      <div class="accordion reveal" id="accordion">
+        <div class="acc">
+          <button class="acc__q">What documents do I need to rent a car? <span class="acc__ic">+</span></button>
+          <div class="acc__a"><p>A valid driver's license (Philippine or international/foreign license accepted for tourists), one government-issued ID, and a credit card or deposit. Drivers must be at least 21 years old.</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc__q">Do you deliver to the airport or my hotel? <span class="acc__ic">+</span></button>
+          <div class="acc__a"><p>Yes! We offer free delivery and pick-up at NAIA, Mactan-Cebu and Puerto Princesa airports, plus most city hotels. Just select your preferred location when booking.</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc__q">Is insurance included in the rate? <span class="acc__ic">+</span></button>
+          <div class="acc__a"><p>All rentals include basic comprehensive insurance and CTPL. Optional full-coverage (zero excess) protection is available at checkout for extra peace of mind.</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc__q">Can I drive between islands? <span class="acc__ic">+</span></button>
+          <div class="acc__a"><p>Yes, with prior notice. Many customers use RoRo ferries to island-hop. Let us know your route and we'll advise on ferry bookings and any inter-island fees.</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc__q">What is your cancellation policy? <span class="acc__ic">+</span></button>
+          <div class="acc__a"><p>Free cancellation up to 24 hours before pick-up for a full refund. Cancellations within 24 hours are charged one day's rental.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA banner ===== -->
+  <section class="ctaband">
+    <div class="container ctaband__inner reveal">
+      <div>
+        <h2>Your Philippine road trip is one click away 🌺</h2>
+        <p>Join thousands of happy drivers exploring the islands with IslaDrive.</p>
+      </div>
+      <a href="#book" class="btn btn--light btn--lg">Book Now</a>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#home" class="brand brand--light">
+          <span class="brand__mark">🌴</span>
+          <span class="brand__text">Isla<span>Drive</span></span>
+        </a>
+        <p>Premium, affordable car rentals across the Philippines. Drive the islands with confidence — trusted by tourists and locals since 2016.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="Viber">✆</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Fleet</h4>
+        <a href="#fleet">Economy cars</a>
+        <a href="#fleet">Sedans</a>
+        <a href="#fleet">SUVs &amp; MPVs</a>
+        <a href="#fleet">Premium vehicles</a>
+      </div>
+      <div class="footer__col">
+        <h4>Company</h4>
+        <a href="#why">Why IslaDrive</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a href="#book">Book now</a>
+      </div>
+      <div class="footer__col">
+        <h4>Get in touch</h4>
+        <a href="tel:+639175550143">📞 +63 917 555 0143</a>
+        <a href="mailto:hello@isladrive.ph">✉️ hello@isladrive.ph</a>
+        <span>📍 Makati City, Metro Manila</span>
+        <span>🕑 Daily 7:00 AM – 9:00 PM</span>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> IslaDrive Car Rental Philippines. All rights reserved.</span>
+      <span class="footer__legal"><a href="#">Privacy</a> · <a href="#">Terms</a> · Mabuhay! 🇵🇭</span>
+    </div>
+  </footer>
+
+  <!-- Booking confirmation modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__box reveal">
+      <button class="modal__close" id="modalClose" aria-label="Close">×</button>
+      <div class="modal__icon">🎉</div>
+      <h3 id="modalTitle">Booking request received!</h3>
+      <p id="modalMsg">Salamat! We've received your request and our team will confirm availability shortly.</p>
+      <button class="btn btn--primary" id="modalOk">Great, thanks!</button>
+    </div>
+  </div>
+
+  <a href="https://m.me/" class="fab" aria-label="Chat with us">💬<span>Chat</span></a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
